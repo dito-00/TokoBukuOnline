@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Pengiriman - Toko Buku</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <header style="margin-bottom: 2rem;">
+            <h1>Tracking Pengiriman</h1>
+            <a href="dashboard.html" class="btn btn-secondary">&larr; Kembali ke Dashboard</a>
+        </header>
+
+        <main>
+            <form id="form-tracking" class="tracking-form">
+                <input type="text" id="nomor-do" placeholder="Masukkan Nomor Delivery Order (Contoh: 20230012 atau 20230013)" required>
+                <button type="submit" class="btn">Cari</button> </form>
+
+            <div id="hasil-tracking" class="tracking-result card">
+                <h3 id="nama-pemesan"></h3>
+                
+                <div class="tracking-details">
+                    <p><strong>Status Pengiriman</strong> <span id="status-pengiriman"></span></p> <p><strong>Ekspedisi</strong> <span id="ekspedisi"></span></p>
+                    <p><strong>Tanggal Kirim</strong> <span id="tgl-kirim"></span></p>
+                    <p><strong>Jenis Paket</strong> <span id="paket"></span></p>
+                    <p><strong>Total Pembayaran</strong> <span id="total"></span></p>
+                </div>
+
+                <h4>Riwayat Perjalanan</h4>
+                <ul id="list-perjalanan" class="perjalanan-list">
+                    </ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

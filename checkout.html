@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan (Checkout) - Toko Buku</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <header style="margin-bottom: 2rem;">
+            <h1>Pemesanan (Checkout)</h1>
+            <a href="dashboard.html" class="btn btn-secondary">&larr; Kembali ke Dashboard</a>
+        </header>
+
+        <main class="checkout-grid">
+            <form id="form-checkout" class="checkout-form card">
+                <section>
+                    <h2>Informasi Pemesan</h2>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap</label>
+                            <input type="text" id="nama" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telepon">Nomor Telepon</label>
+                            <input type="text" id="telepon" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="alamat">Alamat Pengiriman</label>
+                        <textarea id="alamat" rows="4"></textarea>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Informasi Pembayaran</h2>
+                    <div class="form-group">
+                        <label for="metode-bayar">Metode Pembayaran</label>
+                        <select id="metode-bayar">
+                            <option value="va">Virtual Account</option>
+                            <option value="cod">Cash on Delivery (COD)</option>
+                            <option value="transfer">Transfer Bank</option>
+                        </select>
+                    </div>
+                </section>
+
+                <button type="submit" class="btn">Buat Pesanan</button>
+            </form>
+
+            <aside class="order-summary card">
+                <h2>Ringkasan Pesanan</h2>
+                
+                <div id="ringkasan-items">
+                    <p>Keranjang Anda kosong.</p>
+                </div>
+                
+                <hr class="summary-divider">
+
+                <div class="summary-total">
+                    <h3>Total Harga</h3>
+                    <h3 id="total-harga">Rp 0</h3>
+                </div>
+
+            </aside>
+        </main>
+    </div>
+    
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

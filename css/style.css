@@ -1,0 +1,412 @@
+/* --- Global Styles (Dark Mode) --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+        Arial, sans-serif;
+    background: #1A1B26;
+    color: #e0e0e0; 
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+}
+
+h1, h2, h3 {
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+h2 {
+    color: #f0f0f0; 
+}
+
+a {
+    text-decoration: none;
+    color: #FF4747;
+}
+
+/* --- Efek Timbul & Lekukan (Dark Mode) --- */
+.card,
+.btn,
+input[type='text'],
+input[type='email'],
+input[type='password'],
+input[type='number'],
+select,
+textarea,
+.stok-table,
+.modal-content,
+.tracking-result,
+.nav-grid a,
+.header {
+    border-radius: 8px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border: none;
+    transition: all 0.3s ease; 
+}
+
+/* Efek timbul saat hover */
+.btn:hover,
+.nav-grid a:hover,
+.stok-table tbody tr:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); 
+}
+
+.btn {
+    display: inline-block;
+    background-color: #FF4747; 
+    color: #ffffff;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+.btn:hover {
+    background-color: #e04040; 
+}
+
+/* --- Halaman Login (Dark Mode) --- */
+.login-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    padding-left: 10%; 
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/login-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login-container {
+    background: rgba(36, 38, 51, 0.9);
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+    border-top: 4px solid #FF4747;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+}
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+input[type='text'],
+input[type='email'],
+input[type='password'],
+input[type='number'],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #3d3f50; 
+    border-radius: 8px;
+    background: #1A1B26; 
+    color: #e0e0e0; 
+}
+
+.login-container .btn {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.login-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.login-links .modal-link {
+    cursor: pointer;
+    color: #FF4747; 
+    font-weight: 500;
+}
+
+.login-links .modal-link:hover {
+    text-decoration: underline;
+}
+
+/* --- Modal (Dark Mode) --- */
+.modal-overlay {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); 
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #242633; 
+    padding: 25px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+}
+
+.close-btn {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #fff;
+}
+
+/* --- Dashboard (Dark Mode) --- */
+.header {
+    background: #242633; 
+    padding: 1.5rem 2rem;
+    margin-bottom: 2rem;
+}
+
+#greeting {
+    font-size: 1.8rem;
+    font-weight: 400; 
+    color: #ffffff; 
+}
+
+.nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.nav-grid a {
+    display: block;
+    background: #242633; 
+    padding: 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #e0e0e0; 
+    border-top: 4px solid #FF4747;
+    transition: all 0.3s ease; 
+}
+
+.nav-grid a:hover {
+    color: #ffffff; 
+    background: #FF4747; 
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Halaman Stok (Dark Mode) --- */
+.stok-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+    background: #242633; 
+    overflow: hidden; 
+}
+
+.stok-table th,
+.stok-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #3d3f50; 
+}
+
+.stok-table th {
+    background-color: #FF4747;
+    color: white;
+}
+
+.stok-table tbody tr:hover {
+    background-color: #3d3f50; 
+}
+
+.stok-table img {
+    width: 60px;
+    height: auto;
+    border-radius: 4px;
+}
+
+.btn-beli {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    background-color: #007bff; 
+}
+.btn-beli:hover {
+    background-color: #0056b3;
+}
+
+.add-stok-form {
+    background: #242633;
+    padding: 2rem;
+}
+
+.add-stok-form h2 {
+    margin-top: 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.add-stok-form .btn {
+    margin-top: 1rem;
+}
+
+/* --- Halaman Tracking (Dark Mode) --- */
+.tracking-form {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.tracking-form input {
+    flex-grow: 1;
+}
+
+.tracking-result {
+    background: #242633; 
+    padding: 2rem;
+    display: none; 
+}
+
+.tracking-result h3 {
+    border-bottom: 2px solid #3d3f50;
+    padding-bottom: 0.5rem;
+}
+
+.tracking-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.tracking-details p {
+    margin: 0;
+}
+
+.tracking-details p strong {
+    color: #aaa;
+    display: block;
+}
+
+.perjalanan-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 1.5rem;
+    border-top: 1px solid #3d3f50;
+}
+
+.perjalanan-list li {
+    padding: 1rem;
+    border-bottom: 1px solid #3d3f50;
+}
+
+.perjalanan-list li:last-child {
+    border-bottom: none;
+}
+
+.perjalanan-list .waktu {
+    font-weight: bold;
+    color: #FF4747; 
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+/* --- Halaman Checkout (Dark Mode) --- */
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.checkout-form,
+.order-summary {
+    background: #242633; 
+    padding: 2rem;
+}
+
+.order-summary {
+    background-color: #1A1B26; 
+}
+
+/* --- INI BAGIAN YANG BERUBAH --- */
+#ringkasan-items {
+    margin-bottom: 1rem;
+}
+.ringkasan-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* BARU: Agar tombol sejajar */
+    padding: 10px 0;
+    border-bottom: 1px solid #3d3f50;
+}
+.ringkasan-item span:first-child {
+    flex: 1;
+    padding-right: 10px;
+}
+.ringkasan-item span:last-child {
+    font-weight: bold;
+    padding-right: 10px; /* BARU: Beri jarak dari tombol */
+}
+.summary-divider {
+    border: none;
+    border-top: 1px solid #3d3f50;
+    margin: 1rem 0;
+}
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+}
+
+/* BARU: Style Tombol Hapus */
+.btn-hapus {
+    background: #FF4747;
+    color: white;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    transition: background 0.2s ease;
+}
+.btn-hapus:hover {
+    background: #e04040;
+}
+/* --- --- */
